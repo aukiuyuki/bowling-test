@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ボウリング動画撮影</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <h1>ボウリング動画撮影</h1>
+
+    <div class="video-container">
+        <h2>カメラ映像</h2>
+        <video id="camera" autoplay muted playsinline></video>
+    </div>
+
+    <div class="buttons">
+        <button id="startButton">撮影開始</button>
+        <button id="stopButton" disabled>撮影終了</button>
+    </div>
+
+    <p id="status">撮影待機中</p>
+
+    <div class="video-container">
+        <h2>撮影した動画</h2>
+        <video id="recordedVideo" controls playsinline></video>
+    </div>
+
+</body>
+</html>
